@@ -1,0 +1,810 @@
+<div class="min-h-screen bg-white">
+  <!-- INICIO :: MENU HEADER -->
+  <header class="relative border-b border-gray-100 bg-white">
+    <input type="checkbox" id="menu-toggle" class="peer sr-only" />
+    <nav class="mx-auto flex max-w-[1600px] items-center gap-3 px-4 py-3 sm:px-8 sm:py-4 lg:gap-8">
+      <!-- INICIO :: LOGO -->
+      <a href="/" class="shrink-0">
+        <img src="logo1.png" alt="UBIKA" class="h-10 w-32 object-contain sm:h-12 sm:w-44" />
+      </a>
+      <!-- FIN :: LOGO -->
+
+      <!-- INICIO :: MENU -->
+      <ul class="menu menu-horizontal hidden flex-1 items-center gap-1 p-0 text-black lg:flex ml-4">
+        <li>
+          <a class="rounded-lg bg-transparent px-2 py-2 text-base font-semibold text-green-600 hover:bg-green-50">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-home">
+              <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+              <path d="M5 12l-2 0l9 -9l9 9l-2 0" />
+              <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" />
+              <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" />
+            </svg>
+            Inicio
+          </a>
+        </li>
+        <li>
+          <a class="rounded-lg bg-transparent px-2 py-2 text-base font-semibold hover:bg-gray-50"
+            ><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-building-store-pin">
+              <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+              <path d="M3 21h9.673" />
+              <path d="M3 7v1a3 3 0 0 0 6 0v-1" />
+              <path d="M9 8a3 3 0 0 0 6 0v-1" />
+              <path d="M15 8a3 3 0 0 0 6 0v-1h-18l2 -4h14l2 4" />
+              <path d="M5 21l0 -10.15" />
+              <path d="M19 11v-.15" />
+              <path d="M9 21v-4c0 -1.105 .895 -2 2 -2h1.673h.327" />
+              <path d="M21.121 20.121a3 3 0 1 0 -4.242 0c.418 .419 1.125 1.045 2.121 1.879c1.051 -.89 1.759 -1.516 2.121 -1.879" />
+              <path d="M19 18v.01" />
+            </svg>
+            Negocios
+          </a>
+        </li>
+        <li>
+          <a class="rounded-lg bg-transparent px-2 py-2 text-base font-semibold hover:bg-gray-50">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-briefcase">
+              <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+              <path d="M3 9a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v9a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2l0 -9" />
+              <path d="M8 7v-2a2 2 0 0 1 2 -2h4a2 2 0 0 1 2 2v2" />
+              <path d="M12 12l0 .01" />
+              <path d="M3 13a20 20 0 0 0 18 0" />
+            </svg>
+            Profesionales
+          </a>
+        </li>
+        <li>
+          <a class="rounded-lg bg-transparent px-2 py-2 text-base font-semibold hover:bg-gray-50"
+            ><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-shopping-bag-discount">
+              <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+              <path d="M12.5 21h-3.926a3 3 0 0 1 -2.965 -2.544l-1.255 -8.152a2 2 0 0 1 1.977 -2.304h11.339a2 2 0 0 1 1.977 2.304l-.416 2.7" />
+              <path d="M9 11v-5a3 3 0 0 1 6 0v5" />
+              <path d="M16 21l5 -5" />
+              <path d="M21 21v.01" />
+              <path d="M16 16v.01" />
+            </svg>
+            Promociones
+          </a>
+        </li>
+        <li>
+          <a class="rounded-lg bg-transparent px-2 py-2 text-base font-semibold hover:bg-gray-50"
+            ><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-calendar-week">
+              <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+              <path d="M4 7a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12" />
+              <path d="M16 3v4" />
+              <path d="M8 3v4" />
+              <path d="M4 11h16" />
+              <path d="M7 14h.013" />
+              <path d="M10.01 14h.005" />
+              <path d="M13.01 14h.005" />
+              <path d="M16.015 14h.005" />
+              <path d="M13.015 17h.005" />
+              <path d="M7.01 17h.005" />
+              <path d="M10.01 17h.005" />
+            </svg>
+            Eventos
+          </a>
+        </li>
+      </ul>
+      <!-- FIN :: MENU -->
+
+      <!-- INICIO :: BOTONES -->
+      <div class="ml-auto flex items-center gap-2 sm:gap-3">
+        <button class="hidden rounded-lg border border-green-600 px-3 py-2 text-sm font-semibold text-green-600 transition hover:bg-green-50 xl:block">Publica tu negocio</button>
+        <button class="hidden rounded-lg border border-gray-300 px-3 py-2 text-sm font-semibold text-gray-700 transition hover:bg-gray-50 md:block">Iniciar sesión</button>
+        <button class="whitespace-nowrap rounded-lg bg-green-500 px-3 py-2 text-xs font-semibold sm:text-sm text-white shadow-sm transition hover:bg-green-600">Regístrate gratis</button>
+      </div>
+      <!-- FIN :: BOTONES -->
+
+      <!-- INICIO :: BOTON HAMBURGUESA (solo móvil / tablet) -->
+      <label for="menu-toggle" class="flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-lg border border-gray-200 text-gray-700 hover:bg-gray-50 lg:hidden" aria-label="Abrir menú">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-6 w-6">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </label>
+      <!-- FIN :: BOTON HAMBURGUESA -->
+    </nav>
+
+    <!-- INICIO :: MENU MOVIL -->
+    <div class="absolute inset-x-0 top-full z-50 hidden border-b border-gray-100 bg-white shadow-lg peer-checked:block lg:peer-checked:hidden">
+      <ul class="mx-auto flex max-w-[1600px] flex-col gap-1 px-4 py-3 text-base font-semibold text-gray-800 sm:px-8">
+        <li><a href="/" class="block rounded-lg bg-green-50 px-3 py-2.5 text-green-600">Inicio</a></li>
+        <li><a href="/negocios" class="block rounded-lg px-3 py-2.5 hover:bg-gray-50">Negocios</a></li>
+        <li><a href="/profesionales" class="block rounded-lg px-3 py-2.5 hover:bg-gray-50">Profesionales</a></li>
+        <li><a href="/promociones" class="block rounded-lg px-3 py-2.5 hover:bg-gray-50">Promociones</a></li>
+        <li><a href="/eventos" class="block rounded-lg px-3 py-2.5 hover:bg-gray-50">Eventos</a></li>
+      </ul>
+      <div class="mx-auto flex max-w-[1600px] flex-col gap-2 px-4 pb-4 sm:px-8 md:hidden">
+        <button class="rounded-lg border border-green-600 px-3 py-2.5 text-sm font-semibold text-green-600 hover:bg-green-50">Publica tu negocio</button>
+        <button class="rounded-lg border border-gray-300 px-3 py-2.5 text-sm font-semibold text-gray-700 hover:bg-gray-50">Iniciar sesión</button>
+      </div>
+    </div>
+    <!-- FIN :: MENU MOVIL -->
+  </header>
+  <!-- FIN :: MENU HEADER -->
+
+  <!-- INICIO :: SECTION DEL BUSCADOR -->
+  <section class="relative overflow-hidden">
+    <!-- INICIO :: IMAGEN DE FONDO -->
+    <img src="portada2.jpg" alt="" class="absolute inset-0 h-full w-full object-cover" />
+    <!-- INICIO :: IMAGEN DE FONDO -->
+
+    <!-- INICIO :: CONTENIDO DEL BUSCADOR -->
+    <div class="absolute inset-0 bg-black/0"></div>
+
+    <div class="relative mx-auto max-w-[1600px] px-4 py-6 sm:px-8 lg:ml-4 lg:mt-2 lg:py-4">
+      <!-- INICIO :: TITULO -->
+      <div class="max-w-4xl">
+        <h1 class="text-3xl font-bold leading-tight tracking-tight text-gray-900 sm:text-4xl md:text-5xl">
+          ¿Qué estás
+          <span class="text-green-600">buscando?</span>
+        </h1>
+        <p class="mt-2 max-w-3xl text-base font-medium leading-relaxed sm:text-lg md:text-xl">Encuentra negocios, servicios, promociones y mucho más cerca de ti, rápido y fácil.</p>
+      </div>
+      <!-- FIN :: TITULO -->
+
+      <!-- INICIO :: BUSCADOR -->
+      <div class="mt-4 flex w-full max-w-3xl flex-col gap-2 rounded-3xl border border-gray-200 bg-white p-2 shadow-xl md:h-16 md:flex-row md:items-center md:gap-1 md:rounded-full">
+        <!-- INICIO :: BUSCAR NEGOCIO -->
+        <div class="flex min-w-0 flex-1 items-center px-3 py-1 md:py-0">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="h-6 w-6 shrink-0 text-gray-500 stroke-green-700">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <div class="ml-3 flex-1">
+            <input type="search" placeholder="Ej: plomero, restaurante, veterinaria..." class="w-full py-2 md:mt-2 md:py-0 border-none bg-transparent p-0 text-base text-gray-800 outline-none placeholder:text-gray-600 focus:outline-none" />
+          </div>
+        </div>
+        <!-- INICIO :: BUSCAR NEGOCIO -->
+
+        <!-- INICIO :: SEPARADOR -->
+
+        <!-- FIN :: SEPARADOR -->
+
+        <!-- INICIO :: UBICACION -->
+        <div class="flex min-w-0 items-center border-t border-gray-100 px-3 pt-1 md:border-0 md:px-0 md:pt-0">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="h-6 w-6 shrink-0 text-gray-500 stroke-green-700">
+            <path d="M20 10c0 4.993-5.54 10.193-7.32 11.774a1 1 0 0 1-1.36 0C9.54 20.193 4 14.993 4 10a8 8 0 1 1 16 0Z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <div class="ml-0.5 flex flex-1 md:flex-none">
+            <input type="search" placeholder="Ubicación" class="w-full py-2 md:mt-2 md:w-24 md:py-0 border-none bg-transparent text-base text-gray-800 outline-none placeholder:text-gray-700 focus:outline-none" />
+          </div>
+        </div>
+        <!-- FIN :: UBICACION -->
+
+        <!-- INICIO :: BOTON BUSCAR -->
+        <button class="flex h-10 w-full items-center justify-center gap-2 rounded-full md:h-8 bg-green-600 px-6 font-semibold text-white shadow-sm transition hover:bg-green-600 md:w-auto">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-6 w-6">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <span class="md:hidden lg:inline"> Buscar </span>
+        </button>
+        <!-- FIN :: BOTON BUSCAR -->
+      </div>
+      <!-- FIN :: BUSCADOR -->
+
+      <!-- INICIO :: LO MAS BUSCADO -->
+      <div class="mt-6">
+        <div class="mt-3 flex flex-wrap items-center gap-2 sm:gap-3">
+          <p class="w-full text-base font-bold text-white sm:w-auto sm:text-lg">Busqueda populares</p>
+          <button class="rounded-full border border-gray-200 bg-white px-3 py-1.5 text-xs font-bold sm:px-4 sm:py-2 sm:text-sm text-gray-700 shadow-sm transition hover:border-green-500 hover:text-green-600">Restaurantes</button>
+          <button class="rounded-full border border-gray-200 bg-white px-3 py-1.5 text-xs font-bold sm:px-4 sm:py-2 sm:text-sm text-gray-700 shadow-sm transition hover:border-green-500 hover:text-green-600">Plomeros</button>
+          <button class="rounded-full border border-gray-200 bg-white px-3 py-1.5 text-xs font-bold sm:px-4 sm:py-2 sm:text-sm text-gray-700 shadow-sm transition hover:border-green-500 hover:text-green-600">Veterinarias</button>
+          <button class="rounded-full border border-gray-200 bg-white px-3 py-1.5 text-xs font-bold sm:px-4 sm:py-2 sm:text-sm text-gray-700 shadow-sm transition hover:border-green-500 hover:text-green-600">Peluquerías</button>
+          <button class="rounded-full border border-gray-200 bg-white px-3 py-1.5 text-xs font-bold sm:px-4 sm:py-2 sm:text-sm text-gray-700 shadow-sm transition hover:border-green-500 hover:text-green-600">Mecánicos</button>
+        </div>
+      </div>
+      <!-- FIN :: LO MAS BUSCADO -->
+    </div>
+    <!-- FIN :: CONTENIDO DEL BUSCADOR -->
+  </section>
+  <!-- FIN :: SECTION DEL BUSCADOR -->
+
+  <!-- ========================================================= -->
+  <!-- INICIO :: SECCION PROMOCIONES -->
+  <section class="mx-auto max-w-[1600px] px-4 py-4 sm:px-8 lg:px-12">
+    <!-- INICIO :: TITULO PROMOCIONES -->
+    <div class="flex items-center justify-between gap-4">
+      <div>
+        <div class="flex items-center gap-2">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-circle-arrow-right h-8 w-8 shrink-0 sm:h-10 sm:w-10 text-green-600">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+            <path d="M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0 -18" />
+            <path d="M16 12l-4 -4" />
+            <path d="M16 12h-8" />
+            <path d="M12 16l4 -4" />
+          </svg>
+          <div>
+            <h2 class="text-xl font-extrabold tracking-tight text-gray-900 sm:text-2xl">Promociones <span class="text-green-600">vigentes</span></h2>
+            <p class="text-sm md:text-base font-medium text-gray-500">Aprovecha descuentos exclusivos cerca de ti</p>
+          </div>
+        </div>
+      </div>
+
+      <button type="button" class="gap-1 pt-1.5 text-sm font-semibold text-green-600 hover:text-emerald-700 hover:underline shrink-0 cursor-pointer"><span class="hidden sm:inline">Ver todas las promociones</span><span class="sm:hidden">Ver todas</span> →</button>
+    </div>
+    <!-- FIN :: TITULO PROMOCIONES -->
+
+    <div class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <article class="group flex h-full flex-col overflow-hidden rounded-2xl border border-gray-200/90 bg-white shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-[#1EA810]/50 hover:shadow-lg">
+        <!-- Imagen con altura fija -->
+        <div class="relative h-36 w-full shrink-0 overflow-hidden bg-gray-100">
+          <img src="portada.jpg" alt="Descuento en todos los platos" class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105" />
+          <span class="absolute top-3 right-3 rounded-lg bg-linear-to-r from-[#28B418] to-[#138A07] px-2.5 py-1 text-xs font-extrabold tracking-wide text-white shadow-sm"> 20% OFF </span>
+        </div>
+
+        <!-- Cuerpo -->
+        <div class="flex flex-1 flex-col p-4">
+          <h3 class="line-clamp-1 text-base font-bold text-gray-900">Descuento en todos los platos</h3>
+
+          <p class="mt-0.5 truncate text-xs font-medium text-gray-500">Nombre negocio • Ubicación</p>
+
+          <!-- Rating y distancia -->
+          <div class="mt-2.5 flex items-center gap-3 text-xs text-gray-600">
+            <span class="inline-flex items-center gap-1 font-bold text-gray-900">
+              <svg class="h-4 w-4 shrink-0 text-amber-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2.2l2.92 6.08 6.68.93-4.86 4.66 1.18 6.64L12 17.34l-6.22 3.17 1.18-6.64-4.86-4.66 6.68-.93L12 2.2z" />
+              </svg>
+              4.8 <span class="font-normal text-gray-400">(2.1k)</span>
+            </span>
+
+            <span class="inline-flex items-center gap-1 font-medium text-gray-500">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5 shrink-0 text-gray-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" />
+                <path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0" />
+              </svg>
+              A 500 m
+            </span>
+          </div>
+
+          <!-- Footer -->
+          <div class="mt-auto flex items-center justify-between gap-2 pt-3.5">
+            <span class="inline-flex items-center gap-1 text-xs font-medium text-gray-500">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5 shrink-0 text-gray-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+                <path d="M12 7v5l3 3" />
+              </svg>
+              Válido hasta: 30 Dic
+            </span>
+
+            <a href="https://wa.me/573000000000" target="_blank" rel="noopener noreferrer" class="inline-flex shrink-0 items-center gap-1 rounded-full border border-[#1EA810] px-3 py-1 text-xs font-bold text-[#158A09] transition-colors hover:bg-[#1EA810] hover:text-white"> Ver oferta → </a>
+          </div>
+        </div>
+      </article>
+      <!-- Repite los demás <article> aquí dentro -->
+    </div>
+  </section>
+  <!-- FIN :: SECCION PROMOCIONES -->
+  <!-- ========================================================= -->
+
+  <!-- ========================================================= -->
+  <!-- INICIO ::CATEGORIAS -->
+  <section class="mx-auto max-w-[1600px] px-4 mt-4 sm:px-8 lg:px-16">
+    <div class="flex items-center justify-between">
+      <div class="inline-flex items-center">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-settings h-8 w-8 stroke-green-700 sm:h-10 sm:w-10">
+          <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+          <path
+            d="M10.325 4.317c.426 -1.756 2.924 -1.756 3.35 0a1.724 1.724 0 0 0 2.573 1.066c1.543 -.94 3.31 .826 2.37 2.37a1.724 1.724 0 0 0 1.065 2.572c1.756 .426 1.756 2.924 0 3.35a1.724 1.724 0 0 0 -1.066 2.573c.94 1.543 -.826 3.31 -2.37 2.37a1.724 1.724 0 0 0 -2.572 1.065c-.426 1.756 -2.924 1.756 -3.35 0a1.724 1.724 0 0 0 -2.573 -1.066c-1.543 .94 -3.31 -.826 -2.37 -2.37a1.724 1.724 0 0 0 -1.065 -2.572c-1.756 -.426 -1.756 -2.924 0 -3.35a1.724 1.724 0 0 0 1.066 -2.573c-.94 -1.543 .826 -3.31 2.37 -2.37c1 .608 2.296 .07 2.572 -1.065"
+          />
+          <path d="M9 12a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" />
+        </svg>
+        <h2 class="text-xl font-bold text-gray-900 sm:text-2xl">Encuentra lo <span class="text-green-600">que necesitas</span></h2>
+      </div>
+      <button class="hidden text-sm font-semibold text-green-600 hover:text-green-700 md:block">Ver todas las categorias →</button>
+    </div>
+
+    <!-- CATEGORIAS -->
+    <div class="-mx-4 mt-2 flex gap-3 overflow-x-auto px-4 pb-3 pt-2 [scrollbar-width:none] sm:mx-0 sm:gap-4 sm:px-0 md:flex-wrap md:overflow-visible">
+      <!-- INICIO :: RESTAURANTES -->
+      <a routerLink="" class="group flex flex-col items-center justify-center cursor-pointer rounded-2xl border border-gray-200 bg-white shadow-sm transition duration-200 hover:-translate-y-1 hover:border-red-500 hover:shadow-md h-20 w-24 shrink-0">
+        <div class="flex h-10 w-10 items-center justify-center rounded-full bg-red-50 transition duration-200 group-hover:scale-110">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="stroke-red-600 h-8 w-8">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+            <path d="M19 3v12h-5c-.023 -3.681 .184 -7.406 5 -12m0 12v6h-1v-3m-10 -14v17m-3 -17v3a3 3 0 1 0 6 0v-3" />
+          </svg>
+        </div>
+        <h3 class="mt-2 text-sm font-semibold text-gray-800 group-hover:text-red-700">Restaurantes</h3>
+      </a>
+      <!-- FIN :: RESTAURANTES -->
+
+      <!-- INICIO :: SERVICIOS -->
+      <a routerLink="" class="flex flex-col items-center justify-center group cursor-pointer rounded-2xl border border-gray-200 bg-white shadow-sm duration-200 transition hover:-translate-y-1 hover:border-blue-500 hover:shadow-md h-20 w-24 shrink-0">
+        <div class="flex h-10 w-10 items-center justify-center rounded-full bg-blue-100/65 transition duration-200 group-hover:scale-110">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-tool stroke-blue-600 h-8 w-8">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+            <path d="M7 10h3v-3l-3.5 -3.5a6 6 0 0 1 8 8l6 6a2 2 0 0 1 -3 3l-6 -6a6 6 0 0 1 -8 -8l3.5 3.5" />
+          </svg>
+        </div>
+        <h3 class="mt-2 font-semibold text-sm text-gray-900 group-hover:text-blue-700">Servicios</h3>
+      </a>
+      <!-- FIN :: SERVICIOS -->
+
+      <!-- INICIO :: HOGAR -->
+      <a routerLink="" class="flex flex-col items-center justify-center group cursor-pointer rounded-2xl border border-gray-100 bg-white shadow-sm transition hover:-translate-y-1 hover:border-green-500 hover:shadow-md h-20 w-24 shrink-0">
+        <div class="flex h-10 w-10 items-center justify-center rounded-full bg-green-100 transition duration-200 group-hover:scale-110">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-home stroke-green-600 h-8 w-8">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+            <path d="M5 12l-2 0l9 -9l9 9l-2 0" />
+            <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" />
+            <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" />
+          </svg>
+        </div>
+        <h3 class="mt-2 font-semibold text-sm text-gray-900 group-hover:text-green-700">Hogar</h3>
+      </a>
+      <!-- FIN :: HOGAR -->
+
+      <!-- INICIO :: EVENTOS -->
+      <a routerLink="" class="flex flex-col items-center justify-center group cursor-pointer rounded-2xl border border-gray-100 bg-white shadow-sm transition hover:-translate-y-1 hover:border-yellow-600 hover:shadow-md h-20 w-24 shrink-0">
+        <div class="flex h-10 w-10 items-center justify-center rounded-full bg-yellow-100 transition duration-200 group-hover:scale-110">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-confetti stroke-yellow-600 h-8 w-8">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+            <path d="M4 5h2" />
+            <path d="M5 4v2" />
+            <path d="M11.5 4l-.5 2" />
+            <path d="M18 5h2" />
+            <path d="M19 4v2" />
+            <path d="M15 9l-1 1" />
+            <path d="M18 13l2 -.5" />
+            <path d="M18 19h2" />
+            <path d="M19 18v2" />
+            <path d="M14 16.518l-6.518 -6.518l-4.39 9.58a1 1 0 0 0 1.329 1.329l9.579 -4.39" />
+          </svg>
+        </div>
+        <h3 class="mt-2 font-semibold text-sm text-gray-900 group-hover:text-yellow-700">Eventos</h3>
+      </a>
+      <!-- FIN :: EVENTOS -->
+
+      <!-- INICIO :: PROMOCIONES -->
+      <a routerLink="" class="flex flex-col items-center justify-center group cursor-pointer rounded-2xl border border-gray-100 bg-white shadow-sm transition hover:-translate-y-1 hover:border-purple-700 hover:shadow-md h-20 w-24 shrink-0">
+        <div class="flex h-10 w-10 items-center justify-center rounded-full bg-purple-100 transition duration-200 group-hover:scale-110">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-shopping-bag-discount stroke-purple-600 h-8 w-8">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+            <path d="M12.5 21h-3.926a3 3 0 0 1 -2.965 -2.544l-1.255 -8.152a2 2 0 0 1 1.977 -2.304h11.339a2 2 0 0 1 1.977 2.304l-.416 2.7" />
+            <path d="M9 11v-5a3 3 0 0 1 6 0v5" />
+            <path d="M16 21l5 -5" />
+            <path d="M21 21v.01" />
+            <path d="M16 16v.01" />
+          </svg>
+        </div>
+        <h3 class="mt-2 font-semibold text-sm text-gray-900 group-hover:text-purple-700">Promociones</h3>
+      </a>
+      <!-- FIN :: PROMOCIONES -->
+
+      <!-- INICIO :: DEPORTES -->
+      <a routerLink="" class="flex flex-col items-center justify-center group cursor-pointer rounded-2xl border border-gray-100 bg-white shadow-sm transition hover:-translate-y-1 hover:border-cyan-600 hover:shadow-md h-20 w-24 shrink-0">
+        <div class="flex h-10 w-10 items-center justify-center rounded-full bg-cyan-100 transition duration-200 group-hover:scale-110">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-ball-football stroke-cyan-700 h-8 w-8">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+            <path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />
+            <path d="M12 7l4.76 3.45l-1.76 5.55h-6l-1.76 -5.55l4.76 -3.45" />
+            <path d="M12 7v-4m3 13l2.5 3m-.74 -8.55l3.74 -1.45m-11.44 7.05l-2.56 2.95m.74 -8.55l-3.74 -1.45" />
+          </svg>
+        </div>
+        <h3 class="mt-2 font-semibold text-sm text-gray-900 group-hover:text-cyan-700">Deportes</h3>
+      </a>
+      <!-- FIN :: DEPORTES -->
+
+      <!-- INICIO :: MASCOTAS -->
+      <a routerLink="" class="flex flex-col items-center justify-center group cursor-pointer rounded-2xl border border-gray-100 bg-white shadow-sm transition hover:-translate-y-1 hover:border-amber-500 hover:shadow-md h-20 w-24 shrink-0">
+        <div class="flex h-10 w-10 items-center justify-center rounded-full bg-amber-100 transition duration-200 group-hover:scale-110">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-paw stroke-amber-500 h-8 w-8">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+            <path d="M14.7 13.5c-1.1 -2 -1.441 -2.5 -2.7 -2.5c-1.259 0 -1.736 .755 -2.836 2.747c-.942 1.703 -2.846 1.845 -3.321 3.291c-.097 .265 -.145 .677 -.143 .962c0 1.176 .787 2 1.8 2c1.259 0 3 -1 4.5 -1s3.241 1 4.5 1c1.013 0 1.8 -.823 1.8 -2c0 -.285 -.049 -.697 -.146 -.962c-.475 -1.451 -2.512 -1.835 -3.454 -3.538" />
+            <path d="M20.188 8.082a1.039 1.039 0 0 0 -.406 -.082h-.015c-.735 .012 -1.56 .75 -1.993 1.866c-.519 1.335 -.28 2.7 .538 3.052c.129 .055 .267 .082 .406 .082c.739 0 1.575 -.742 2.011 -1.866c.516 -1.335 .273 -2.7 -.54 -3.052l-.001 0" />
+            <path d="M9.474 9c.055 0 .109 0 .163 -.011c.944 -.128 1.533 -1.346 1.32 -2.722c-.203 -1.297 -1.047 -2.267 -1.932 -2.267c-.055 0 -.109 0 -.163 .011c-.944 .128 -1.533 1.346 -1.32 2.722c.204 1.293 1.048 2.267 1.933 2.267" />
+            <path d="M16.456 6.733c.214 -1.376 -.375 -2.594 -1.32 -2.722a1.164 1.164 0 0 0 -.162 -.011c-.885 0 -1.728 .97 -1.93 2.267c-.214 1.376 .375 2.594 1.32 2.722c.054 .007 .108 .011 .162 .011c.885 0 1.73 -.974 1.93 -2.267" />
+            <path d="M5.69 12.918c.816 -.352 1.054 -1.719 .536 -3.052c-.436 -1.124 -1.271 -1.866 -2.009 -1.866c-.14 0 -.277 .027 -.407 .082c-.816 .352 -1.054 1.719 -.536 3.052c.436 1.124 1.271 1.866 2.009 1.866c.14 0 .277 -.027 .407 -.082" />
+          </svg>
+        </div>
+        <h3 class="mt-2 font-semibold text-sm text-gray-900 group-hover:text-amber-700">Mascotas</h3>
+      </a>
+      <!-- FIN :: MASCOTAS -->
+
+      <!-- INICIO :: SALUD -->
+      <a routerLink="" class="flex flex-col items-center justify-center group cursor-pointer rounded-2xl border border-gray-100 bg-white shadow-sm transition hover:-translate-y-1 hover:border-pink-700 hover:shadow-md w-24 h-20 shrink-0">
+        <div class="flex h-10 w-10 items-center justify-center rounded-full bg-pink-100 transition duration-200 group-hover:scale-110">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-heart-plus stroke-pink-600 h-8 w-8">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+            <path d="M12 20l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.96 6.053" />
+            <path d="M16 19h6" />
+            <path d="M19 16v6" />
+          </svg>
+        </div>
+        <h3 class="mt-2 font-semibold text-sm text-gray-900 group-hover:text-pink-700">Salud</h3>
+      </a>
+      <!-- FIN :: SALUD -->
+
+      <!-- INICIO :: BELLEZA -->
+      <a routerLink="" class="flex flex-col items-center justify-center group cursor-pointer rounded-2xl border border-gray-100 bg-white shadow-sm transition hover:-translate-y-1 hover:border-indigo-700 hover:shadow-md h-20 w-24 shrink-0">
+        <div class="flex h-10 w-10 items-center justify-center rounded-full bg-indigo-100 transition duration-200 group-hover:scale-110">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-cut stroke-indigo-700 h-8 w-8">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+            <path d="M4 17a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+            <path d="M14 17a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+            <path d="M9.15 14.85l8.85 -10.85" />
+            <path d="M6 4l8.85 10.85" />
+          </svg>
+        </div>
+        <h3 class="mt-2 font-semibold text-sm text-gray-900 group-hover:text-indigo-700">Belleza</h3>
+      </a>
+      <!-- FIN :: BELLEZA -->
+
+      <!-- INICIO :: MAS CATEGORIAS -->
+      <a routerLink="" class="flex flex-col items-center justify-center group cursor-pointer rounded-2xl border border-gray-100 bg-white shadow-sm transition hover:-translate-y-1 hover:border-teal-700 hover:shadow-md h-20 w-24 shrink-0">
+        <div class="flex h-10 w-10 items-center justify-center rounded-full bg-teal-100 transition duration-200 group-hover:scale-110">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-device-desktop-bolt w-8 h-8 stroke-teal-400">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+            <path d="M14.5 16h-10.5a1 1 0 0 1 -1 -1v-10a1 1 0 0 1 1 -1h16a1 1 0 0 1 1 1v7.5" />
+            <path d="M7 20h6" />
+            <path d="M9 16v4" />
+            <path d="M19 16l-2 3h4l-2 3" />
+          </svg>
+        </div>
+        <h3 class="mt-2 font-semibold text-sm text-gray-900 group-hover:text-teal-700">Tecnologia</h3>
+      </a>
+      <!-- FIN :: MAS CATEGORIAS -->
+    </div>
+  </section>
+  <!-- FIN  ::CATEGORIAS -->
+  <!-- ========================================================= -->
+
+  <!-- ========================================================= -->
+  <!-- INICIO :: NEGOCIOS CERCA DE TI Y PROFESIONALES -->
+  <section class="mx-auto max-w-[1600px] px-4 py-6 sm:px-8 sm:py-10 lg:px-16">
+    <div class="flex flex-col gap-4 lg:flex-row lg:gap-3">
+      <!-- INICIO :: NEGOCIOS CERCA DE TI -->
+      <div class="w-full min-w-0 rounded-lg border border-gray-200 px-2.5 py-2 lg:py-0.5">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-2">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-building-store w-10 h-10 shrink-0 text-green-600">
+              <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+              <path d="M3 21l18 0" />
+              <path d="M3 7v1a3 3 0 0 0 6 0v-1m0 1a3 3 0 0 0 6 0v-1m0 1a3 3 0 0 0 6 0v-1h-18l2 -4h14l2 4 " />
+              <path d="M5 21l0 -10.15" />
+              <path d="M19 21l0 -10.15" />
+              <path d="M9 21v-4a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v4" />
+            </svg>
+            <div>
+              <h2 class="text-lg font-extrabold">Negocios <span class="text-green-500"> cerca de ti </span></h2>
+              <p class="font-medium text-xs text-gray-500">Descubre los mejores negocios</p>
+            </div>
+          </div>
+          <button class="hidden hover:text-green-600 font-semibold text-xs text-green-600 md:block">Ver todos los negocios →</button>
+        </div>
+        <div class="mt-2 pb-1">
+          <div class="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-2 xl:grid-cols-3">
+            <!-- INICIO :: CARD -->
+            <article class="flex h-full flex-col overflow-hidden rounded-xl border border-gray-200 bg-white shadow-md transition-shadow hover:shadow-lg relative pb-3">
+              <img src="portada.jpg" alt="Café Trunks" class="h-24 w-full object-cover" />
+
+              <span class="absolute top-2 right-2 rounded-full bg-green-100/95 px-2.5 py-0.5 text-xs font-medium text-green-800 shadow-xs ring-1 ring-green-600/20"> Abierto </span>
+
+              <div class="flex flex-1 flex-col px-3 pt-2.5">
+                <h2 class="text-sm font-bold text-gray-900 line-clamp-1">Café Trunks</h2>
+
+                <div class="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-gray-600">
+                  <span class="inline-flex items-center gap-1 font-bold text-gray-900">
+                    <svg class="h-4 w-4 shrink-0 text-amber-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12 2.2l2.92 6.08 6.68.93-4.86 4.66 1.18 6.64L12 17.34l-6.22 3.17 1.18-6.64-4.86-4.66 6.68-.93L12 2.2z" />
+                    </svg>
+                    4.8 <span class="font-normal text-gray-400">(2.1k)</span>
+                  </span>
+
+                  <span class="inline-flex items-center gap-1 font-medium text-gray-500 whitespace-nowrap">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5 shrink-0 text-gray-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                      <path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" />
+                      <path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0" />
+                    </svg>
+                    A 500 m
+                  </span>
+                </div>
+
+                <p class="mt-2 text-xs font-medium text-gray-500 line-clamp-1">Cafetería • <span>Castilla</span></p>
+
+                <footer class="mt-auto flex items-center justify-end pt-3">
+                  <a href="/negocio/cafe-trunks" class="inline-flex shrink-0 items-center gap-1 rounded-full bg-green-200 px-3 py-1 text-xs font-medium text-green-800 transition-colors hover:bg-[#1EA810] hover:text-white"> Ver negocio → </a>
+                </footer>
+              </div>
+            </article>
+            <!-- FIN :: CARD -->
+            <!-- FIN :: CARD -->
+          </div>
+        </div>
+      </div>
+
+      <!-- FIN :: NEGOCIOS CERCA DE TI -->
+
+      <!-- INICIO :: PROFESIONALES CERCA DE TI -->
+      <div class="w-full min-w-0 rounded-lg border border-gray-200 px-2.5 py-2 lg:py-0.5">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-2">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-briefcase w-10 h-10 shrink-0 text-green-600">
+              <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+              <path d="M3 9a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v9a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2l0 -9" />
+              <path d="M8 7v-2a2 2 0 0 1 2 -2h4a2 2 0 0 1 2 2v2" />
+              <path d="M12 12l0 .01" />
+              <path d="M3 13a20 20 0 0 0 18 0" />
+            </svg>
+            <div>
+              <h2 class="text-lg font-extrabold">Profesionales <span class="text-green-500"> cerca de ti </span></h2>
+              <p class="font-medium text-xs text-gray-500">Encuentra expertos y servicios profesionales</p>
+            </div>
+          </div>
+          <button class="hidden hover:text-green-600 font-semibold text-xs text-green-600 md:block">Ver todos los profesionales →</button>
+        </div>
+
+        <div class="mt-2">
+          <div class="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-2 xl:grid-cols-3">
+            <!-- INICIO :: CARD -->
+            <article class="flex h-full flex-col overflow-hidden rounded-xl border border-gray-200 bg-white shadow-md transition-shadow hover:shadow-lg relative pb-3">
+              <img src="portada.jpg" alt="Café Trunks" class="h-24 w-full object-cover" />
+              <span class="absolute top-2 right-2 rounded-full bg-green-100/95 px-2.5 py-0.5 text-xs font-medium text-green-800 shadow-xs ring-1 ring-green-600/20"> Disponible </span>
+              <div class="flex flex-1 flex-col px-3 pt-2.5">
+                <h2 class="text-sm font-bold text-gray-900 line-clamp-1">Carlos perez</h2>
+                <div class="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-gray-600">
+                  <span class="inline-flex items-center gap-1 font-bold text-gray-900">
+                    <svg class="h-4 w-4 shrink-0 text-amber-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12 2.2l2.92 6.08 6.68.93-4.86 4.66 1.18 6.64L12 17.34l-6.22 3.17 1.18-6.64-4.86-4.66 6.68-.93L12 2.2z" />
+                    </svg>
+                    4.8 <span class="font-normal text-gray-400">(2.1k)</span>
+                  </span>
+                  <span class="inline-flex items-center gap-1 font-medium text-gray-500 whitespace-nowrap">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5 shrink-0 text-gray-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                      <path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" />
+                      <path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0" />
+                    </svg>
+                    A 500 m
+                  </span>
+                </div>
+                <p class="mt-2 text-xs font-medium text-gray-500 line-clamp-1">Mecanico • <span>Castilla</span></p>
+                <footer class="mt-auto flex items-center justify-end pt-3">
+                  <a href="/negocio/cafe-trunks" class="inline-flex shrink-0 items-center gap-1 rounded-full bg-green-200 px-3 py-1 text-xs font-medium text-green-800 transition-colors hover:bg-[#1EA810] hover:text-white"> Ver perfil → </a>
+                </footer>
+              </div>
+            </article>
+            <!-- FIN :: CARD -->
+            <!-- INICIO :: CARD -->
+
+            <!-- FIN :: CARD -->
+          </div>
+        </div>
+      </div>
+      <!-- FIN :: PROFESIONALES CERCA DE TI -->
+    </div>
+  </section>
+  <!-- FIN :: NEGOCIOS CERCA DE TI Y PROFESIONALES -->
+  <!-- ========================================================= -->
+
+  <!-- ========================================================= -->
+  <!-- INICIO :: EVENTOS Y NUEVOS EMPRENDIMIENTOS -->
+
+  <section class="mx-auto max-w-[1600px] px-4 sm:px-8">
+    <div class="flex flex-col gap-4 lg:flex-row lg:gap-2">
+      <!-- ========================================================= -->
+      <!-- INICIO :: EVENTOS CERCA DE TI -->
+      <div class="w-full min-w-0 rounded-lg border border-gray-200 bg-gray-50">
+        <div class="flex items-center justify-between p-4">
+          <div class="flex gap-2 items-center">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-calendar-week w-10 h-10 shrink-0 stroke-green-700">
+              <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+              <path d="M4 7a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12" />
+              <path d="M16 3v4" />
+              <path d="M8 3v4" />
+              <path d="M4 11h16" />
+              <path d="M7 14h.013" />
+              <path d="M10.01 14h.005" />
+              <path d="M13.01 14h.005" />
+              <path d="M16.015 14h.005" />
+              <path d="M13.015 17h.005" />
+              <path d="M7.01 17h.005" />
+              <path d="M10.01 17h.005" />
+            </svg>
+            <div>
+              <h2 class="text-lg font-extrabold">¿Que esta pasando <span class="text-green-600">cerca de ti</span></h2>
+              <p class="font-medium text-xs text-gray-400">Eventos, ferias y actividades en medellin</p>
+            </div>
+          </div>
+          <button class="hidden hover:text-green-600 font-semibold text-xs text-green-600 md:block">Ver todos los eventos →</button>
+        </div>
+
+        <div class="flex flex-1 flex-col justify-between gap-2.5 p-2">
+          <!-- Evento 1 -->
+          <a href="/evento/concierto-maluma" class="group flex items-center gap-3.5 rounded-xl border border-gray-200 bg-white p-2.5 transition-all hover:border-green-300 hover:bg-green-50/30">
+            <div class="flex h-12 w-12 shrink-0 flex-col items-center justify-center rounded-lg bg-green-100 text-green-800">
+              <span class="text-sm font-extrabold leading-none">20</span>
+              <span class="mt-0.5 text-[10px] font-bold uppercase tracking-wide">SEP</span>
+            </div>
+            <div class="min-w-0 flex-1">
+              <div class="flex items-center gap-2">
+                <h3 class="truncate text-sm font-bold text-gray-900 group-hover:text-[#1EA810]">Concierto Maluma</h3>
+                <span class="shrink-0 rounded-full bg-green-100 px-2 py-0.5 text-[10px] font-semibold text-green-800"> En vivo </span>
+              </div>
+              <p class="mt-0.5 truncate text-xs font-medium text-gray-500">8:00 PM • La Macarena</p>
+            </div>
+            <span aria-hidden="true" class="shrink-0 pr-1 text-sm font-semibold text-gray-400 transition-transform group-hover:translate-x-0.5 group-hover:text-[#1EA810]"> → </span>
+          </a>
+        </div>
+      </div>
+      <!-- ========================================================= -->
+      <!-- FIN :: EVENTOS CERCA DE TI -->
+
+      <!-- ========================================================= -->
+      <!-- INICIO :: EVENTOS CERCA DE TI -->
+      <div class="flex w-full min-w-0 flex-col rounded-2xl border border-gray-200 bg-white p-4">
+        <header class="flex items-center justify-between gap-4">
+          <div class="flex items-center gap-3">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="w-10 h-10 stroke-green-700 shrink-0">
+              <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+              <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+            </svg>
+
+            <div>
+              <h2 class="text-lg font-extrabold text-gray-900">Descubre <span class="text-green-600">nuevos emprendimientos</span></h2>
+              <p class="text-xs font-medium text-gray-500">Apoya el talento local y encuentra ideas únicas.</p>
+            </div>
+          </div>
+          <button class="hidden hover:text-green-600 font-semibold text-xs text-green-600 md:block">Conocer marcas →</button>
+        </header>
+
+        <div class="mt-4 grid flex-1 grid-cols-1 gap-3 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-2 xl:grid-cols-3">
+          <!-- Emprendimiento 1 -->
+          <a href="/negocio/taller-barro-vivo" class="group relative flex h-full flex-col overflow-hidden rounded-xl border border-gray-200 bg-white pb-3 shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:border-green-300 hover:shadow-md">
+            <div class="relative h-32 w-full overflow-hidden bg-gray-100">
+              <img src="portada.jpg" alt="Taller Barro Vivo" class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105" />
+              <div aria-hidden="true" class="pointer-events-none absolute inset-0 bg-linear-to-t from-black/25 via-transparent to-transparent"></div>
+              <span class="absolute top-2 left-2 rounded-full bg-white/95 px-2.5 py-0.5 text-[10px] font-bold tracking-wide text-[#1EA810] shadow-xs ring-1 ring-black/5"> Nuevo </span>
+            </div>
+
+            <div class="flex flex-1 flex-col px-3 pt-2.5 text-center">
+              <h3 class="truncate text-sm font-bold text-gray-900 transition-colors group-hover:text-green-600">Barro Vivo</h3>
+              <p class="mt-0.5 line-clamp-1 text-xs font-medium text-gray-500">Cerámica • Laureles</p>
+
+              <div class="mt-auto flex justify-center pt-3">
+                <span class="inline-flex shrink-0 items-center justify-center gap-1 rounded-full bg-green-100 px-3.5 py-1 text-xs font-semibold text-green-800 transition-colors group-hover:bg-[#1EA810] group-hover:text-white"> Conocer marca → </span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+      <!-- ========================================================= -->
+      <!-- FIN :: EVENTOS CERCA DE TI -->
+    </div>
+  </section>
+
+  <div class="mx-auto mt-8 max-w-[1600px] px-4 sm:mt-10 sm:px-8">
+    <section class="relative isolate w-full overflow-hidden rounded-3xl bg-[#0a0c0a] md:min-h-[130px]">
+      <!-- Imagen de fondo (mujer + degradado + línea + pin) -->
+      <img src="banner.jpg" alt="Mujer sosteniendo un letrero de abierto" class="h-24 w-full object-cover object-left md:absolute md:inset-0 md:h-full" />
+
+      <!-- Contenido -->
+      <div class="relative z-10 flex flex-col gap-5 p-5 md:min-h-[130px] md:flex-row md:items-center md:gap-0 md:py-4 md:pl-[24%] md:pr-5 lg:pr-8">
+        <!-- Título -->
+        <div class="md:flex-1 md:pr-14 lg:pl-22">
+          <h2 class="text-lg font-semibold leading-tight text-white lg:text-xl">¿Tienes un negocio o servicio?</h2>
+          <p class="mt-1 text-sm leading-snug text-white/80 md:text-xs lg:text-[13px]">Haz que más personas te encuentren en UBIKA.</p>
+        </div>
+
+        <!-- Separador -->
+        <div class="hidden h-20 w-px shrink-0 bg-white/25 md:block"></div>
+
+        <!-- Beneficios -->
+        <ul class="space-y-2 md:px-4 lg:px-8">
+          <li class="flex items-center gap-2.5 whitespace-nowrap text-sm text-white md:text-xs lg:text-[13px]">
+            <span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#4fd12a]">
+              <svg viewBox="0 0 24 24" class="h-3 w-3" fill="none" stroke="#0a0c0a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
+            </span>
+            Registra tu negocio gratis
+          </li>
+          <li class="flex items-center gap-2.5 whitespace-nowrap text-sm text-white md:text-xs lg:text-[13px]">
+            <span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#4fd12a]">
+              <svg viewBox="0 0 24 24" class="h-3 w-3" fill="none" stroke="#0a0c0a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
+            </span>
+            Publica promociones y eventos
+          </li>
+          <li class="flex items-center gap-2.5 whitespace-nowrap text-sm text-white md:text-xs lg:text-[13px]">
+            <span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#4fd12a]">
+              <svg viewBox="0 0 24 24" class="h-3 w-3" fill="none" stroke="#0a0c0a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
+            </span>
+            Aumenta tus ventas
+          </li>
+        </ul>
+
+        <!-- Botón -->
+        <a href="/registrar-negocio" class="inline-flex w-full shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-xl md:w-auto bg-gradient-to-r from-[#7CE82B] to-[#a6f23a] px-4 py-3 text-xs font-semibold text-[#0a0c0a] shadow-[0_0_20px_rgba(124,232,43,.35)] ring-1 ring-[#7CE82B] transition hover:brightness-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white lg:px-5 lg:py-3.5 lg:text-sm">
+          <span class="flex h-4 w-4 items-center justify-center rounded-full bg-[#0a0c0a]">
+            <svg viewBox="0 0 24 24" class="h-3 w-3" fill="none" stroke="#7CE82B" stroke-width="4" stroke-linecap="round"><path d="M12 5v14M5 12h14" /></svg>
+          </span>
+          Publica en UBIKA
+          <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+        </a>
+      </div>
+    </section>
+  </div>
+
+  <footer class="border-t border-white/10 bg-[#0A0C09] text-white mt-8">
+    <div class="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+      <!-- Fila superior: Logo, navegación y redes sociales -->
+      <div class="flex flex-col items-center justify-between gap-6 md:flex-row">
+        <!-- Logo de UBIKA en blanco y verde -->
+        <a href="/" class="inline-flex shrink-0 items-center focus:outline-none">
+          <img src="logo2.jpg" alt="UBIKA - Encuentra lo que buscas" class="h-16 w-auto object-contain sm:h-16" />
+        </a>
+
+        <!-- Navegación principal del footer -->
+        <nav aria-label="Navegación del pie de página">
+          <ul class="flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-xs font-medium text-gray-200 sm:text-sm">
+            <li>
+              <a href="/" class="transition-colors hover:text-[#84E116]">Inicio</a>
+            </li>
+            <li aria-hidden="true" class="select-none text-white/25">|</li>
+            <li>
+              <a href="/negocios" class="transition-colors hover:text-[#84E116]">Negocios</a>
+            </li>
+            <li aria-hidden="true" class="select-none text-white/25">|</li>
+            <li>
+              <a href="/profesionales" class="transition-colors hover:text-[#84E116]">Profesionales</a>
+            </li>
+            <li aria-hidden="true" class="select-none text-white/25">|</li>
+            <li>
+              <a href="/promociones" class="transition-colors hover:text-[#84E116]">Promociones</a>
+            </li>
+            <li aria-hidden="true" class="select-none text-white/25">|</li>
+            <li>
+              <a href="/eventos" class="transition-colors hover:text-[#84E116]">Eventos</a>
+            </li>
+            <li aria-hidden="true" class="select-none text-white/25">|</li>
+            <li>
+              <a href="/ayuda" class="transition-colors hover:text-[#84E116]">Ayuda</a>
+            </li>
+            <li aria-hidden="true" class="select-none text-white/25">|</li>
+            <li>
+              <a href="/contacto" class="transition-colors hover:text-[#84E116]">Contacto</a>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Redes sociales -->
+        <div class="flex shrink-0 items-center gap-3">
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook de UBIKA" class="flex h-8 w-8 items-center justify-center rounded-full bg-white text-[#0A0C09] transition-all hover:scale-105 hover:bg-[#84E116]">
+            <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M13.5 22v-8.2h2.7l.4-3.2h-3.1V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.5v3.2h2.8V22h3.2z" />
+            </svg>
+          </a>
+
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram de UBIKA" class="flex h-8 w-8 items-center justify-center rounded-full bg-white text-[#0A0C09] transition-all hover:scale-105 hover:bg-[#84E116]">
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2.5" y="2.5" width="19" height="19" rx="5" ry="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+            </svg>
+          </a>
+
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube de UBIKA" class="flex h-8 w-8 items-center justify-center rounded-full bg-white text-[#0A0C09] transition-all hover:scale-105 hover:bg-[#84E116]">
+            <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21.6 7.2a2.7 2.7 0 0 0-1.9-1.9C18 4.8 12 4.8 12 4.8s-6 0-7.7.5a2.7 2.7 0 0 0-1.9 1.9A28.3 28.3 0 0 0 2 12a28.3 28.3 0 0 0 .4 4.8 2.7 2.7 0 0 0 1.9 1.9c1.7.5 7.7.5 7.7.5s6 0 7.7-.5a2.7 2.7 0 0 0 1.9-1.9A28.3 28.3 0 0 0 22 12a28.3 28.3 0 0 0-.4-4.8zM10 15.1V8.9l5.2 3.1-5.2 3.1z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Línea divisoria -->
+      <hr class="my-6 border-white/15" />
+
+      <!-- Fila inferior: Copyright y enlaces legales -->
+      <div class="flex flex-col items-center justify-between gap-3 text-xs text-gray-400 sm:flex-row">
+        <p>© 2026 UBIKA. Todos los derechos reservados.</p>
+
+        <div class="flex flex-wrap items-center justify-center gap-x-3 gap-y-1">
+          <a href="/terminos-y-condiciones" class="transition-colors hover:text-white"> Términos y condiciones </a>
+          <span aria-hidden="true" class="text-white/25">|</span>
+          <a href="/politica-de-privacidad" class="transition-colors hover:text-white"> Política de privacidad </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</div>
