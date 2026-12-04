@@ -1,0 +1,125 @@
+Revisa qué archivos cambiaste o creaste
+git status
+
+Prepara (agrega) los archivos para el commit
+git add .
+
+Guarda los cambios con un mensaje descriptivo
+git commit -m "feat(registro): mejora UI de formulario de usuario y beneficios"
+
+Trae cambios remotos antes de subir (buena práctica)
+git pull --rebase origin main
+
+Sube tus cambios al repositorio remoto
+git push origin main
+
+
+
+Guía Completa de Git — Proyecto UBIKA
+
+Esta guía reúne los comandos paso a paso tanto para actualizar un proyecto que ya está en Git como para subir un proyecto desde cero a un repositorio remoto (GitHub, GitLab, Azure DevOps, etc.).
+
+Parte 1: Actualizar un proyecto que YA está en Git
+
+Usa estos pasos cuando tu carpeta ya tiene Git inicializado y enlazado a un repositorio remoto.
+
+1. Revisa el estado de tus archivos
+
+git status
+
+
+¿Para qué sirve? Muestra en rojo los archivos modificados o nuevos sin preparar y en verde los que ya agregaste al staging area (área de preparación).
+
+2. Agrega los cambios al área de preparación
+
+git add .
+
+
+¿Para qué sirve? Prepara todos los archivos modificados o creados en el directorio actual para incluirlos en el siguiente commit.
+
+Alternativa: para agregar un solo archivo, usa git add ruta/del/archivo.
+
+3. Guarda una versión con un mensaje descriptivo
+
+git commit -m "feat(registro): mejora UI de formulario de usuario y beneficios"
+
+
+¿Para qué sirve? Crea un punto de guardado (commit) en tu historial local con una descripción clara de los cambios realizados.
+
+4. Sincroniza cambios remotos antes de subir
+
+git pull --rebase origin main
+
+
+¿Para qué sirve? Descarga cambios recientes del repositorio remoto y reubica tus commits locales encima para mantener un historial limpio.
+
+Nota: si tu rama principal se llama master, reemplaza main por master.
+
+5. Sube tus cambios al repositorio remoto
+
+git push origin main
+
+
+¿Para qué sirve? Envía tus commits locales al servidor remoto para respaldar tu trabajo y compartirlo.
+
+Parte 2: Subir un proyecto a Git DESDE CERO
+
+Usa estos pasos cuando creas un proyecto o módulo nuevo (por ejemplo, frontend, API o scripts SQL) y aún no tiene control de versiones con Git.
+
+1. Prepara tu archivo .gitignore
+
+Asegúrate de tener un .gitignore en la raíz del proyecto antes del primer commit para excluir carpetas temporales, dependencias o secretos (node_modules/, dist/, bin/, obj/, .env, credenciales, cadenas de conexión).
+
+2. Inicializa el repositorio local
+
+git init
+
+
+¿Para qué sirve? Crea el repositorio Git en la carpeta actual generando el directorio oculto .git donde se almacena el historial.
+
+3. Agrega todos los archivos al área de preparación
+
+git add .
+
+
+¿Para qué sirve? Selecciona los archivos del proyecto (ignorando lo indicado en .gitignore) para registrarlos en el primer commit.
+
+4. Crea el primer commit
+
+git commit -m "chore: commit inicial del proyecto UBIKA"
+
+
+¿Para qué sirve? Guarda la primera versión base del proyecto en tu historial local.
+
+5. Renombra la rama principal a main
+
+git branch -M main
+
+
+¿Para qué sirve? Establece main como el nombre de la rama principal del repositorio local.
+
+6. Vincula tu repositorio local con el remoto
+
+git remote add origin https://github.com/TU_USUARIO/ubika.git
+
+
+¿Para qué sirve? Registra la URL del repositorio remoto bajo el alias origin. Solo se ejecuta una vez al configurar el enlace.
+
+Corregir URL si te equivocaste: git remote set-url origin https://github.com/TU_USUARIO/nueva-url.git
+
+7. Sube el proyecto por primera vez y vincula la rama
+
+git push -u origin main
+
+
+¿Para qué sirve? Sube la rama main al repositorio remoto y con -u (upstream) deja vinculada tu rama local con origin/main para que en futuras ocasiones puedas usar git push y git pull directamente.
+
+Comandos útiles del día a día
+
+git log --oneline -n 10: muestra los últimos 10 commits en una línea cada uno.
+
+git diff: muestra los cambios exactos línea por línea antes de hacer git add.
+
+git checkout -b feature/nombre-rama: crea y cambia a una rama nueva para trabajar sin afectar main.
+
+git switch main: vuelve a la rama main.

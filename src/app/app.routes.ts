@@ -4,12 +4,6 @@ import { RegistroUsuario } from './landingPage/componentes/registro-usuario/regi
 
 export const routes: Routes = [
   {
-    path: '',
-    redirectTo: 'landing',
-    pathMatch: 'full',
-  },
-
-  {
     path: 'landing',
     component: Landing,
   },
