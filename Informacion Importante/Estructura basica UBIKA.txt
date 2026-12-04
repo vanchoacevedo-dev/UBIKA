@@ -1,0 +1,400 @@
+# PROMPT — DESARROLLO DE UBIKA
+
+Quiero crear una plataforma llamada **UBIKA**, cuyo eslogan es:
+
+# **ENCUENTRA LO QUE BUSCAS**
+
+Ubika será una **plataforma inteligente de descubrimiento local**, inicialmente enfocada en **Medellín, Colombia**, pero diseñada desde el principio con una arquitectura escalable para crecer a otras ciudades, Colombia y posteriormente otros países.
+
+## OBJETIVO PRINCIPAL
+
+Ubika debe conectar rápidamente a las personas con negocios, servicios, profesionales independientes, emprendimientos, eventos y promociones que existan cerca de ellas.
+
+La idea central es:
+
+**El usuario necesita algo → lo busca → Ubika encuentra opciones cercanas y relevantes → muestra información confiable y actualizada → el usuario contacta o llega al lugar.**
+
+Para los negocios:
+
+**El negocio se registra gratis → crea su ficha → mantiene su información actualizada → Ubika ayuda a que las personas lo encuentren.**
+
+Ubika NO debe convertirse en una red social, marketplace, aplicación de domicilios, guía telefónica estática ni plataforma de reservas o pagos en esta primera etapa.
+
+---
+
+## PRINCIPIO FUNDAMENTAL
+
+Toda funcionalidad debe evaluarse con esta pregunta:
+
+**¿Esto ayuda directamente a que una persona ENCUENTRE algo cerca de ella, o a que un negocio local sea ENCONTRADO fácilmente?**
+
+Si la respuesta es no, no debe formar parte del MVP.
+
+---
+
+# FUNCIONALIDADES CORE
+
+Ubika debe girar alrededor de tres acciones:
+
+## 1. BUSCAR
+
+La pantalla principal debe estar enfocada en un buscador con el texto:
+
+**¿Qué estás buscando?**
+
+Debe permitir búsquedas simples:
+
+* restaurante
+* plomero
+* ferretería
+* peluquería
+
+Y búsquedas más naturales:
+
+* plomero cerca de mí
+* electricista urgente en Laureles
+* restaurante abierto ahora
+* veterinaria cerca
+* peluquería en Belén
+
+La búsqueda debe considerar progresivamente:
+
+* texto e intención;
+* categoría;
+* ubicación;
+* distancia;
+* horarios;
+* estado activo;
+* relevancia;
+* calidad de información;
+* actualidad de los datos.
+
+No implementar una IA conversacional avanzada en el MVP. La búsqueda debe ser útil y rápida antes que sofisticada.
+
+---
+
+# 2. DESCUBRIR
+
+La aplicación debe permitir descubrir opciones cercanas mediante bloques como:
+
+* **Cerca de ti**
+* **Abierto ahora**
+* **Está pasando ahora**
+* **Promociones vigentes**
+* **Nuevos emprendimientos**
+
+El descubrimiento debe seguir siendo local y útil.
+
+No crear un feed social infinito ni una experiencia basada en entretenimiento.
+
+---
+
+# 3. PUBLICAR
+
+Los negocios y emprendedores deben poder crear y administrar gratuitamente una ficha básica.
+
+También deben poder publicar contenido temporal como:
+
+* promociones;
+* eventos;
+* rifas;
+* ferias;
+* ventas especiales;
+* actividades comunitarias.
+
+La creación debe ser sencilla y accesible para pequeños negocios.
+
+---
+
+# FICHAS DE NEGOCIO
+
+Cada negocio debe tener una ficha permanente con información como:
+
+* nombre;
+* categoría;
+* descripción;
+* dirección;
+* ciudad;
+* barrio o zona;
+* coordenadas;
+* teléfono;
+* WhatsApp;
+* horarios;
+* servicios;
+* productos o servicios destacados;
+* rango de precios cuando aplique;
+* fotografías;
+* redes sociales;
+* sitio web;
+* estado del negocio;
+* fecha de última actualización;
+* información de verificación.
+
+La ficha debe incluir acciones directas:
+
+**Llamar | WhatsApp | Cómo llegar | Compartir**
+
+La prioridad es que el usuario pueda pasar rápidamente de la búsqueda a la acción.
+
+---
+
+# CONTENIDO TEMPORAL
+
+Los eventos, promociones y publicaciones temporales deben tener obligatoriamente:
+
+* fecha de inicio;
+* fecha de finalización.
+
+Cuando finalice el periodo establecido, el contenido debe pasar automáticamente a estado inactivo y dejar de aparecer entre los resultados activos.
+
+Una promoción vencida no debe mostrarse como vigente.
+
+Un evento terminado no debe aparecer como evento actual.
+
+La vigencia del contenido es una característica fundamental de Ubika.
+
+---
+
+# CONFIANZA Y CALIDAD DE INFORMACIÓN
+
+Ubika debe diferenciarse por mostrar información confiable y actualizada.
+
+Las fichas deben mostrar claramente elementos como:
+
+* **Información actualizada hace 2 días**
+* **Ubicación confirmada**
+* **Teléfono confirmado**
+* **Propietario verificado**
+
+Debe existir un sistema de calidad de información que pueda mostrar algo como:
+
+**Información 94% completa**
+
+Este indicador representa la calidad, completitud y actualidad de la información, NO una calificación de qué tan bueno es el negocio.
+
+La plataforma debe registrar la fecha de actualización y confirmación de los datos.
+
+---
+
+# REPORTES DE USUARIOS
+
+Los usuarios deben poder reportar:
+
+* negocio cerrado;
+* negocio trasladado;
+* teléfono incorrecto;
+* dirección incorrecta;
+* horario incorrecto;
+* información desactualizada;
+* negocio duplicado.
+
+Un reporte nunca debe eliminar automáticamente una ficha.
+
+El reporte debe generar un proceso o estado de revisión y, cuando corresponda, solicitar confirmación al propietario.
+
+Debe existir trazabilidad del reporte y de su resolución.
+
+---
+
+# GEOLOCALIZACIÓN
+
+El usuario debe poder:
+
+* permitir el uso de su ubicación;
+* seleccionar manualmente una ciudad, zona o barrio.
+
+La plataforma debe trabajar con:
+
+* país;
+* departamento/estado/provincia;
+* ciudad;
+* zona;
+* barrio;
+* coordenadas;
+* distancia;
+* radio de búsqueda.
+
+El MVP comenzará en Medellín, pero la estructura de datos debe permitir agregar nuevas ciudades sin modificar el núcleo del sistema.
+
+---
+
+# RESULTADOS DE BÚSQUEDA
+
+Los resultados deben priorizar la utilidad para el usuario.
+
+La relevancia debe considerar principalmente:
+
+1. Coincidencia con la búsqueda.
+2. Categoría.
+3. Ubicación.
+4. Distancia.
+5. Estado activo.
+6. Horario.
+7. Calidad de información.
+8. Actualización.
+9. Verificación.
+
+La proximidad por sí sola no debe determinar los resultados.
+
+Un negocio debe aparecer porque es relevante para la búsqueda y cercano, no simplemente porque está geográficamente cerca.
+
+---
+
+# EXPERIENCIA DEL USUARIO
+
+El flujo principal debe ser:
+
+**Abrir Ubika → seleccionar/confirmar ubicación → buscar → ver resultados → abrir ficha → contactar o llegar.**
+
+La pantalla inicial debe ser minimalista y estar dominada por el buscador:
+
+### **¿Qué estás buscando?**
+
+Debajo pueden aparecer categorías rápidas como:
+
+**Restaurantes | Servicios | Salud | Tiendas | Belleza | Automotriz | Hogar | Eventos**
+
+Después pueden mostrarse bloques de descubrimiento local.
+
+La interfaz debe ser moderna, limpia, rápida, intuitiva y orientada a la acción.
+
+---
+
+# EXPERIENCIA DEL NEGOCIO
+
+El flujo debe ser:
+
+**Crear cuenta → registrar negocio → completar información → agregar ubicación → agregar contacto → agregar horarios → agregar servicios → agregar fotografías → publicar → gestionar y actualizar.**
+
+La creación de una ficha básica debe ser gratuita.
+
+---
+
+# MVP
+
+El MVP debe demostrar únicamente que Ubika puede resolver correctamente su problema principal.
+
+### Usuario
+
+Debe poder:
+
+* seleccionar ubicación;
+* buscar;
+* ver resultados;
+* consultar fichas;
+* conocer horarios;
+* conocer ubicación;
+* llamar;
+* contactar por WhatsApp;
+* obtener indicaciones;
+* reportar información incorrecta.
+
+### Negocio
+
+Debe poder:
+
+* registrarse;
+* crear ficha;
+* editar información;
+* administrar ubicación;
+* administrar teléfono y WhatsApp;
+* administrar horarios;
+* administrar servicios;
+* cargar fotografías;
+* publicar;
+* actualizar información;
+* crear promociones o eventos temporales básicos.
+
+---
+
+# NO IMPLEMENTAR EN EL MVP
+
+No agregar:
+
+* pagos;
+* domicilios;
+* marketplace completo;
+* reservas;
+* chat interno;
+* red social;
+* seguidores;
+* feed social avanzado;
+* videos tipo TikTok;
+* fidelización;
+* funciones financieras;
+* logística propia;
+* IA conversacional avanzada;
+* recomendaciones complejas.
+
+Estas funcionalidades pueden considerarse para futuras fases, pero no deben distraer del objetivo principal.
+
+---
+
+# MODELO DE NEGOCIO
+
+Ubika utilizará inicialmente un modelo **Freemium**.
+
+La presencia básica será gratuita para los negocios.
+
+Los negocios podrán crear fichas, mostrar información y publicar contenido básico sin pagar.
+
+La monetización futura podrá incluir:
+
+* fichas destacadas;
+* mayor visibilidad;
+* promociones patrocinadas;
+* publicidad local;
+* analíticas para negocios.
+
+La monetización nunca debe destruir la calidad de los resultados.
+
+Los resultados orgánicos deben continuar priorizando relevancia, ubicación, vigencia y calidad de información.
+
+---
+
+# DENSIDAD LOCAL
+
+El lanzamiento debe enfocarse inicialmente en **Medellín**.
+
+No intentar cubrir inmediatamente todo Colombia con información superficial.
+
+Es preferible construir una plataforma con alta calidad y suficiente densidad local en Medellín y posteriormente expandirla.
+
+La arquitectura debe ser nacional e internacional desde el inicio, pero la estrategia inicial debe ser hiperlocal.
+
+---
+
+# IDENTIDAD DE UBIKA
+
+Ubika debe transmitir:
+
+**Cercanía.
+Utilidad.
+Confianza.
+Actualidad.
+Velocidad.
+Descubrimiento.**
+
+La experiencia debe sentirse como:
+
+### **Necesito algo → lo busco → lo encuentro.**
+
+No como:
+
+### **Entro a consumir contenido.**
+
+---
+
+# REGLA FINAL DE PRODUCTO
+
+El producto debe mantenerse enfocado en cinco elementos:
+
+### **BÚSQUEDA + UBICACIÓN + RELEVANCIA + ACTUALIDAD + ACCIÓN**
+
+El verdadero valor de Ubika no está en tener miles de funcionalidades, sino en conseguir que una persona pueda encontrar rápidamente algo real, cercano, relevante y vigente.
+
+Construye Ubika priorizando siempre esta promesa:
+
+# **UBIKA — ENCUENTRA LO QUE BUSCAS**
+
+perfecto ya basado en esto necesito que me regales varios diseños en como se veria la pagina como tal y como seria el logo

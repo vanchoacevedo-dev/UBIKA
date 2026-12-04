@@ -1,0 +1,281 @@
+<div class="min-h-screen bg-gray-50 py-10 px-4 sm:px-6 lg:px-8">
+  <section class="mx-auto max-w-6xl">
+    <!-- Encabezado -->
+    <div class="mb-8 text-center">
+      <h1 class="text-3xl font-extrabold tracking-tight text-gray-900 sm:text-4xl">Crea tu cuenta en <span class="text-green-600">UBIKA</span></h1>
+      <p class="mt-2 text-base text-gray-600">Conecta con negocios locales, profesionales verificados y beneficios exclusivos en tu ciudad.</p>
+    </div>
+
+    <!-- Contenedor Principal (Formulario + Beneficios) -->
+    <div class="flex flex-col lg:flex-row gap-8 items-start">
+      <!-- COLUMNA IZQUIERDA: FORMULARIO -->
+      <div class="w-full lg:flex-[2] rounded-2xl bg-white p-6 sm:p-8 shadow-lg border border-gray-100">
+        <form class="space-y-4">
+          <!-- Nombres y Apellidos -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <label class="input input-bordered flex items-center gap-2 w-full focus-within:border-green-600">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 stroke-green-600 shrink-0">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0" />
+                <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+              </svg>
+              <span class="text-sm font-semibold text-gray-700">Nombres:</span>
+              <input type="text" class="grow text-sm text-gray-800 placeholder:text-gray-400" placeholder="Ej. José María" />
+            </label>
+
+            <label class="input input-bordered flex items-center gap-2 w-full focus-within:border-green-600">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 stroke-green-600 shrink-0">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />
+                <path d="M9 10a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+                <path d="M6.168 18.849a4 4 0 0 1 3.832 -2.849h4a4 4 0 0 1 3.834 2.855" />
+              </svg>
+              <span class="text-sm font-semibold text-gray-700">Apellidos:</span>
+              <input type="text" class="grow text-sm text-gray-800 placeholder:text-gray-400" placeholder="Ej. Vergara Castro" />
+            </label>
+          </div>
+
+          <!-- Identificación -->
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-3">
+            <div class="md:col-span-4">
+              <select class="select select-bordered w-full text-sm font-medium text-gray-700 focus:border-green-600">
+                <option disabled selected>Tipo de documento</option>
+                <option value="CC">Cédula de Ciudadanía</option>
+                <option value="CE">Cédula de Extranjería</option>
+                <option value="TI">Tarjeta de Identidad</option>
+                <option value="PPT">PPT</option>
+              </select>
+            </div>
+
+            <div class="md:col-span-5">
+              <label class="input input-bordered flex items-center gap-2 w-full focus-within:border-green-600">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 stroke-green-600 shrink-0">
+                  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                  <path d="M3 7a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v10a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3l0 -10" />
+                  <path d="M7 10a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                  <path d="M15 8l2 0" />
+                  <path d="M15 12l2 0" />
+                  <path d="M7 16l10 0" />
+                </svg>
+                <input type="text" class="grow text-sm text-gray-800 placeholder:text-gray-400" placeholder="N° de identificación" />
+              </label>
+            </div>
+
+            <div class="md:col-span-3">
+              <button type="button" class="btn bg-green-600 hover:bg-green-700 text-white border-none w-full">Verificar</button>
+            </div>
+          </div>
+
+          <!-- Email -->
+          <label class="input input-bordered flex items-center gap-2 w-full focus-within:border-green-600">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 stroke-green-600 shrink-0">
+              <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+              <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" />
+              <path d="M3 7l9 6l9 -6" />
+            </svg>
+            <span class="text-sm font-semibold text-gray-700">Correo:</span>
+            <input type="email" class="grow text-sm text-gray-800 placeholder:text-gray-400" placeholder="Ej. jose@correo.com" />
+          </label>
+
+          <!-- Contraseñas -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <label class="input input-bordered flex items-center gap-2 w-full focus-within:border-green-600">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 stroke-green-600 shrink-0">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2l0 -6" />
+                <path d="M8 11v-4a4 4 0 1 1 8 0v4" />
+                <path d="M15 16h.01" />
+                <path d="M12.01 16h.01" />
+                <path d="M9.02 16h.01" />
+              </svg>
+              <span class="text-sm font-semibold text-gray-700">Contraseña:</span>
+              <input type="password" class="grow text-sm text-gray-800 placeholder:text-gray-400" placeholder="Mín. 8 caracteres" />
+            </label>
+
+            <label class="input input-bordered flex items-center gap-2 w-full focus-within:border-green-600">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 stroke-green-600 shrink-0">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2l0 -6" />
+                <path d="M8 11v-4a4 4 0 1 1 8 0v4" />
+                <path d="M15 16h.01" />
+                <path d="M12.01 16h.01" />
+                <path d="M9.02 16h.01" />
+              </svg>
+              <span class="text-sm font-semibold text-gray-700">Confirmar:</span>
+              <input type="password" class="grow text-sm text-gray-800 placeholder:text-gray-400" placeholder="Repite tu contraseña" />
+            </label>
+          </div>
+
+          <!-- Teléfonos -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <label class="input input-bordered flex items-center gap-2 w-full focus-within:border-green-600">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 stroke-green-600 shrink-0">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" />
+                <path d="M15 7a2 2 0 0 1 2 2" />
+                <path d="M15 3a6 6 0 0 1 6 6" />
+              </svg>
+              <span class="text-sm font-semibold text-gray-700">Celular:</span>
+              <input type="tel" class="grow text-sm text-gray-800 placeholder:text-gray-400" placeholder="Ej. 300 123 4567" />
+            </label>
+
+            <label class="input input-bordered flex items-center gap-2 w-full focus-within:border-green-600">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 stroke-green-600 shrink-0">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" />
+              </svg>
+              <span class="text-sm font-semibold text-gray-700">Fijo:</span>
+              <input type="tel" class="grow text-sm text-gray-800 placeholder:text-gray-400" placeholder="Opcional" />
+            </label>
+          </div>
+
+          <!-- Localización -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <label class="input input-bordered flex items-center gap-2 w-full focus-within:border-green-600">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 stroke-green-600 shrink-0">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M11.33 13.447a5.001 5.001 0 0 0 -6.33 .553v-9a5 5 0 0 1 7 0a5 5 0 0 0 7 0v6" />
+                <path d="M5 21v-7" />
+                <path d="M18 22l3.35 -3.284a2.143 2.143 0 0 0 .005 -3.071a2.242 2.242 0 0 0 -3.129 -.006l-.224 .22l-.223 -.22a2.242 2.242 0 0 0 -3.128 -.006a2.143 2.143 0 0 0 -.006 3.071l3.355 3.296" />
+              </svg>
+              <span class="text-sm font-semibold text-gray-700">País:</span>
+              <input type="text" class="grow text-sm text-gray-800 placeholder:text-gray-400" value="Colombia" placeholder="Ej. Colombia" />
+            </label>
+
+            <label class="input input-bordered flex items-center gap-2 w-full focus-within:border-green-600">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 stroke-green-600 shrink-0">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M3 21h8.537" />
+                <path d="M9 8l1 0" />
+                <path d="M9 12l1 0" />
+                <path d="M9 16l1 0" />
+                <path d="M14 8l1 0" />
+                <path d="M14 12l1 0" />
+                <path d="M5 21v-16c0 -1.105 .895 -2 2 -2h10c1.105 0 2 .895 2 2v8.536" />
+                <path d="M15 19l2 2l4 -4" />
+              </svg>
+              <span class="text-sm font-semibold text-gray-700">Ciudad:</span>
+              <input type="text" class="grow text-sm text-gray-800 placeholder:text-gray-400" placeholder="Ej. Medellín" />
+            </label>
+          </div>
+
+          <!-- Foto de perfil (corregido) -->
+          <div class="form-control w-full">
+            <label class="label py-1">
+              <span class="label-text text-sm font-semibold text-gray-700 flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 stroke-green-600">
+                  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                  <path d="M11 20h-6a2 2 0 0 1 -2 -2v-9a2 2 0 0 1 2 -2h1a2 2 0 0 0 2 -2a1 1 0 0 1 1 -1h6a1 1 0 0 1 1 1a2 2 0 0 0 2 2h1a2 2 0 0 1 2 2v4" />
+                  <path d="M9 13a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" />
+                  <path d="M15 19l2 2l4 -4" />
+                </svg>
+                Foto de perfil (opcional)
+              </span>
+            </label>
+            <input type="file" accept="image/png, image/jpeg, image/webp" class="file-input file-input-bordered file-input-success w-full text-sm text-gray-600" />
+          </div>
+
+          <!-- Autorización Habeas Data -->
+          <div class="pt-2">
+            <label class="flex items-start gap-3 cursor-pointer">
+              <input type="checkbox" class="checkbox checkbox-success checkbox-sm mt-0.5" />
+              <span class="text-sm text-gray-600 leading-snug">
+                Autorizo el tratamiento de mis datos personales de acuerdo con la
+                <a href="#" class="font-semibold text-green-600 hover:underline">Política de Privacidad y Tratamiento de Datos</a>.
+              </span>
+            </label>
+          </div>
+
+          <!-- Botón de envío -->
+          <button type="submit" class="btn bg-green-600 hover:bg-green-700 text-white border-none w-full text-base font-semibold mt-4">Crear mi cuenta en UBIKA</button>
+
+          <p class="text-center text-sm text-gray-500 pt-2">
+            ¿Ya tienes una cuenta?
+            <a href="#" class="font-semibold text-green-600 hover:underline">Inicia sesión aquí</a>
+          </p>
+        </form>
+      </div>
+
+      <!-- COLUMNA DERECHA: BENEFICIOS DE UBIKA -->
+      <aside class="w-full lg:flex-[1] rounded-2xl bg-gradient-to-br from-green-50 to-emerald-50/60 p-6 sm:p-8 border border-green-200 shadow-sm">
+        <span class="inline-block rounded-full bg-green-600/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-green-700"> Comunidad UBIKA </span>
+        <h2 class="mt-3 text-2xl font-bold text-gray-900">Todo lo que ganas al ser parte de UBIKA</h2>
+        <p class="mt-2 text-sm text-gray-600">Una sola cuenta para descubrir, conectar y hacer crecer tu presencia local.</p>
+
+        <ul class="mt-6 space-y-4">
+          <li class="flex items-start gap-3">
+            <div class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-green-600 text-white">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5">
+                <path d="M5 12l5 5l10 -10" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-sm font-bold text-gray-900">Guarda tus lugares y expertos favoritos</h3>
+              <p class="text-xs text-gray-600">Ten siempre a la mano los negocios y profesionales de confianza en tu ciudad.</p>
+            </div>
+          </li>
+
+          <li class="flex items-start gap-3">
+            <div class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-green-600 text-white">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5">
+                <path d="M5 12l5 5l10 -10" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-sm font-bold text-gray-900">Promociones y descuentos exclusivos</h3>
+              <p class="text-xs text-gray-600">Aprovecha ofertas reales publicadas directamente por comercios activos cerca de ti.</p>
+            </div>
+          </li>
+
+          <li class="flex items-start gap-3">
+            <div class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-green-600 text-white">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5">
+                <path d="M5 12l5 5l10 -10" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-sm font-bold text-gray-900">Califica y comparte tu experiencia</h3>
+              <p class="text-xs text-gray-600">Ayuda a otros usuarios con reseñas auténticas sobre los servicios que contratas.</p>
+            </div>
+          </li>
+
+          <li class="flex items-start gap-3">
+            <div class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-green-600 text-white">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5">
+                <path d="M5 12l5 5l10 -10" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-sm font-bold text-gray-900">Descubre y crea eventos locales</h3>
+              <p class="text-xs text-gray-600">Entérate de ferias, talleres y actividades en tu zona o publica los tuyos.</p>
+            </div>
+          </li>
+
+          <li class="flex items-start gap-3">
+            <div class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-green-600 text-white">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5">
+                <path d="M5 12l5 5l10 -10" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-sm font-bold text-gray-900">Múltiples perfiles en una sola cuenta</h3>
+              <p class="text-xs text-gray-600">Cuando quieras, activa tu propio negocio o perfil profesional sin crear otro usuario.</p>
+            </div>
+          </li>
+
+          <li class="flex items-start gap-3">
+            <div class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-green-600 text-white">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5">
+                <path d="M5 12l5 5l10 -10" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-sm font-bold text-gray-900">Directorio siempre vigente</h3>
+              <p class="text-xs text-gray-600">Solo ves negocios y profesionales activos recientemente, sin perfiles abandonados.</p>
+            </div>
+          </li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+</div>

@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, Signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 
 @Component({
@@ -8,5 +8,13 @@ import { RouterLink } from '@angular/router';
   styleUrl: './landing.scss',
 })
 export class Landing {
+  modalUsuarioRegistro = false;
 
+  abrirModalUsuarioRegistro() {
+    this.modalUsuarioRegistro = true;
+    console.log('no abre', this.modalUsuarioRegistro);
+  }
+  cerrarModalUsuarioRegistro() {
+    this.modalUsuarioRegistro = false;
+  }
 }

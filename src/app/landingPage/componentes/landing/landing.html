@@ -90,7 +90,7 @@
       <div class="ml-auto flex items-center gap-2 sm:gap-3">
         <button class="hidden rounded-lg border border-green-600 px-3 py-2 text-sm font-semibold text-green-600 transition hover:bg-green-50 xl:block">Publica tu negocio</button>
         <button class="hidden rounded-lg border border-gray-300 px-3 py-2 text-sm font-semibold text-gray-700 transition hover:bg-gray-50 md:block">Iniciar sesión</button>
-        <button class="whitespace-nowrap rounded-lg bg-green-500 px-3 py-2 text-xs font-semibold sm:text-sm text-white shadow-sm transition hover:bg-green-600">Regístrate gratis</button>
+        <button type="button" class="whitespace-nowrap rounded-lg bg-green-500 px-3 py-2 text-xs font-semibold sm:text-sm text-white shadow-sm transition hover:bg-green-600" (click)="abrirModalUsuarioRegistro()">Regístrate gratis</button>
       </div>
       <!-- FIN :: BOTONES -->
 
@@ -125,11 +125,9 @@
   <section class="relative overflow-hidden">
     <!-- INICIO :: IMAGEN DE FONDO -->
     <img src="portada2.jpg" alt="" class="absolute inset-0 h-full w-full object-cover" />
-    <!-- INICIO :: IMAGEN DE FONDO -->
+    <!-- FIN :: IMAGEN DE FONDO -->
 
     <!-- INICIO :: CONTENIDO DEL BUSCADOR -->
-    <div class="absolute inset-0 bg-black/0"></div>
-
     <div class="relative mx-auto max-w-[1600px] px-4 py-6 sm:px-8 lg:ml-4 lg:mt-2 lg:py-4">
       <!-- INICIO :: TITULO -->
       <div class="max-w-4xl">
@@ -137,7 +135,7 @@
           ¿Qué estás
           <span class="text-green-600">buscando?</span>
         </h1>
-        <p class="mt-2 max-w-3xl text-base font-medium leading-relaxed sm:text-lg md:text-xl">Encuentra negocios, servicios, promociones y mucho más cerca de ti, rápido y fácil.</p>
+        <p class="mt-2 max-w-3xl text-base font-medium leading-relaxed text-gray-800 sm:text-lg md:text-xl">Encuentra negocios, servicios, promociones y mucho más cerca de ti, rápido y fácil.</p>
       </div>
       <!-- FIN :: TITULO -->
 
@@ -145,39 +143,35 @@
       <div class="mt-4 flex w-full max-w-3xl flex-col gap-2 rounded-3xl border border-gray-200 bg-white p-2 shadow-xl md:h-16 md:flex-row md:items-center md:gap-1 md:rounded-full">
         <!-- INICIO :: BUSCAR NEGOCIO -->
         <div class="flex min-w-0 flex-1 items-center px-3 py-1 md:py-0">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="h-6 w-6 shrink-0 text-gray-500 stroke-green-700">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="h-6 w-6 shrink-0 stroke-green-700 text-gray-500">
             <circle cx="11" cy="11" r="8"></circle>
             <path d="m21 21-4.3-4.3"></path>
           </svg>
           <div class="ml-3 flex-1">
-            <input type="search" placeholder="Ej: plomero, restaurante, veterinaria..." class="w-full py-2 md:mt-2 md:py-0 border-none bg-transparent p-0 text-base text-gray-800 outline-none placeholder:text-gray-600 focus:outline-none" />
+            <input type="search" placeholder="Ej: plomero, restaurante, veterinaria..." class="w-full border-none bg-transparent p-0 py-2 text-base text-gray-800 outline-none placeholder:text-gray-600 focus:outline-none md:mt-2 md:py-0" />
           </div>
         </div>
-        <!-- INICIO :: BUSCAR NEGOCIO -->
-
-        <!-- INICIO :: SEPARADOR -->
-
-        <!-- FIN :: SEPARADOR -->
+        <!-- FIN :: BUSCAR NEGOCIO -->
 
         <!-- INICIO :: UBICACION -->
-        <div class="flex min-w-0 items-center border-t border-gray-100 px-3 pt-1 md:border-0 md:px-0 md:pt-0">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="h-6 w-6 shrink-0 text-gray-500 stroke-green-700">
+        <div class="flex min-w-0 items-center border-t border-gray-100 px-3 pt-1 md:border-l md:border-t-0 md:pl-3 md:pr-0 md:pt-0">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="h-6 w-6 shrink-0 stroke-green-700 text-gray-500">
             <path d="M20 10c0 4.993-5.54 10.193-7.32 11.774a1 1 0 0 1-1.36 0C9.54 20.193 4 14.993 4 10a8 8 0 1 1 16 0Z"></path>
             <circle cx="12" cy="10" r="3"></circle>
           </svg>
           <div class="ml-0.5 flex flex-1 md:flex-none">
-            <input type="search" placeholder="Ubicación" class="w-full py-2 md:mt-2 md:w-24 md:py-0 border-none bg-transparent text-base text-gray-800 outline-none placeholder:text-gray-700 focus:outline-none" />
+            <input type="search" placeholder="Ubicación" class="w-full border-none bg-transparent py-2 text-base text-gray-800 outline-none placeholder:text-gray-700 focus:outline-none md:mt-2 md:w-24 md:py-0" />
           </div>
         </div>
         <!-- FIN :: UBICACION -->
 
         <!-- INICIO :: BOTON BUSCAR -->
-        <button class="flex h-10 w-full items-center justify-center gap-2 rounded-full md:h-8 bg-green-600 px-6 font-semibold text-white shadow-sm transition hover:bg-green-600 md:w-auto">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-6 w-6">
+        <button type="button" class="flex h-10 w-full items-center justify-center gap-2 rounded-full bg-green-600 px-6 font-semibold text-white shadow-sm transition hover:bg-green-700 md:h-11 md:w-auto">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5">
             <circle cx="11" cy="11" r="8"></circle>
             <path d="m21 21-4.3-4.3"></path>
           </svg>
-          <span class="md:hidden lg:inline"> Buscar </span>
+          <span class="md:hidden lg:inline">Buscar</span>
         </button>
         <!-- FIN :: BOTON BUSCAR -->
       </div>
@@ -186,19 +180,50 @@
       <!-- INICIO :: LO MAS BUSCADO -->
       <div class="mt-6">
         <div class="mt-3 flex flex-wrap items-center gap-2 sm:gap-3">
-          <p class="w-full text-base font-bold text-white sm:w-auto sm:text-lg">Busqueda populares</p>
-          <button class="rounded-full border border-gray-200 bg-white px-3 py-1.5 text-xs font-bold sm:px-4 sm:py-2 sm:text-sm text-gray-700 shadow-sm transition hover:border-green-500 hover:text-green-600">Restaurantes</button>
-          <button class="rounded-full border border-gray-200 bg-white px-3 py-1.5 text-xs font-bold sm:px-4 sm:py-2 sm:text-sm text-gray-700 shadow-sm transition hover:border-green-500 hover:text-green-600">Plomeros</button>
-          <button class="rounded-full border border-gray-200 bg-white px-3 py-1.5 text-xs font-bold sm:px-4 sm:py-2 sm:text-sm text-gray-700 shadow-sm transition hover:border-green-500 hover:text-green-600">Veterinarias</button>
-          <button class="rounded-full border border-gray-200 bg-white px-3 py-1.5 text-xs font-bold sm:px-4 sm:py-2 sm:text-sm text-gray-700 shadow-sm transition hover:border-green-500 hover:text-green-600">Peluquerías</button>
-          <button class="rounded-full border border-gray-200 bg-white px-3 py-1.5 text-xs font-bold sm:px-4 sm:py-2 sm:text-sm text-gray-700 shadow-sm transition hover:border-green-500 hover:text-green-600">Mecánicos</button>
+          <p class="w-full text-base font-bold text-white drop-shadow-sm sm:w-auto sm:text-lg">Búsquedas populares</p>
+          <button type="button" class="rounded-full border border-gray-200 bg-white px-3 py-1.5 text-xs font-bold text-gray-700 shadow-sm transition hover:border-green-500 hover:text-green-600 sm:px-4 sm:py-2 sm:text-sm">Restaurantes</button>
+          <button type="button" class="rounded-full border border-gray-200 bg-white px-3 py-1.5 text-xs font-bold text-gray-700 shadow-sm transition hover:border-green-500 hover:text-green-600 sm:px-4 sm:py-2 sm:text-sm">Plomeros</button>
+          <button type="button" class="rounded-full border border-gray-200 bg-white px-3 py-1.5 text-xs font-bold text-gray-700 shadow-sm transition hover:border-green-500 hover:text-green-600 sm:px-4 sm:py-2 sm:text-sm">Veterinarias</button>
+          <button type="button" class="rounded-full border border-gray-200 bg-white px-3 py-1.5 text-xs font-bold text-gray-700 shadow-sm transition hover:border-green-500 hover:text-green-600 sm:px-4 sm:py-2 sm:text-sm">Peluquerías</button>
+          <button type="button" class="rounded-full border border-gray-200 bg-white px-3 py-1.5 text-xs font-bold text-gray-700 shadow-sm transition hover:border-green-500 hover:text-green-600 sm:px-4 sm:py-2 sm:text-sm">Mecánicos</button>
         </div>
       </div>
       <!-- FIN :: LO MAS BUSCADO -->
     </div>
+    <!-- Dentro de tu <section class="relative overflow-hidden">, como hijo directo -->
+
     <!-- FIN :: CONTENIDO DEL BUSCADOR -->
   </section>
   <!-- FIN :: SECTION DEL BUSCADOR -->
+
+  <!-- INICIO :: REGLA DE ORO UBIKA -->
+  <div class="border-y border-emerald-200/70 bg-emerald-50/70">
+    <div class="mx-auto flex max-w-[1600px] flex-col gap-2 px-4 py-3 sm:px-8 lg:flex-row lg:items-center lg:justify-between">
+      <div class="flex items-start gap-3">
+        <!-- Ícono de escudo / verificación -->
+        <div class="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-emerald-100 text-emerald-700">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="h-10 w-10">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" />
+            <path d="m9 12 2 2 4-4" />
+          </svg>
+        </div>
+
+        <div>
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="text-xs font-extrabold uppercase tracking-wider text-emerald-800"> Regla de oro UBIKA </span>
+            <span class="rounded-md bg-emerald-700 px-2 py-0.5 text-[11px] font-bold text-white"> CADA 12 DÍAS </span>
+          </div>
+          <p class="mt-0.5 text-xs text-gray-700 sm:text-sm">Negocios y profesionales ingresan al menos una vez cada <strong class="font-semibold text-gray-900">12 días</strong> para seguir visibles; si no, el perfil se oculta automáticamente para evitar datos desactualizados.</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1.5 pl-10 text-xs font-semibold text-emerald-800 lg:pl-0">
+        <span class="h-2 w-2 rounded-full bg-emerald-600"></span>
+        <span>Directorio siempre activo y al día</span>
+      </div>
+    </div>
+  </div>
+  <!-- FIN :: REGLA DE ORO UBIKA -->
 
   <!-- ========================================================= -->
   <!-- INICIO :: SECCION PROMOCIONES -->
@@ -807,4 +832,68 @@
       </div>
     </div>
   </footer>
+
+  <!-- INICIO :: MODAL REGISTRAR USUARIO -->
+
+  @if (modalUsuarioRegistro) {
+    <dialog class="modal modal-open backdrop-blur-sm bg-black/60">
+      <div class="modal-box max-w-4xl p-8 bg-white rounded-3xl shadow-2xl border border-gray-100 relative">
+        <!-- Botón cerrar rápido en la esquina superior derecha -->
+        <button type="button" class="btn btn-sm btn-circle btn-ghost absolute right-4 top-4 text-gray-400 hover:text-gray-700 hover:bg-gray-100" (click)="cerrarModalUsuarioRegistro()">✕</button>
+
+        <!-- Encabezado para dar contexto -->
+        <div class="text-center mb-8">
+          <h2 class="text-3xl md:text-4xl font-extrabold text-gray-800 tracking-tight">¿Cómo deseas <span class="text-green-600">registrarte</span>?</h2>
+          <p class="text-gray-500 mt-2 text-base md:text-lg">Selecciona el perfil que mejor se adapte a lo que necesitas</p>
+        </div>
+
+        <!-- Grid responsive de 3 columnas -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- TARJETA 1: USUARIO -->
+          <div class="group cursor-pointer flex flex-col justify-between items-center p-6 rounded-2xl border-2 border-gray-100 bg-white shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-green-600 hover:shadow-xl hover:shadow-green-600/15 hover:bg-green-50/30">
+            <div class="w-full text-center">
+              <h1 class="text-2xl lg:text-3xl font-extrabold text-green-600 tracking-wider">USUARIO</h1>
+              <p class="text-sm md:text-base text-gray-600 font-medium mt-2 min-h-[3rem] line-clamp-2">Encuentra lo que buscas cerca de ti.</p>
+            </div>
+
+            <div class="my-6 w-full h-48 flex items-center justify-center overflow-hidden">
+              <img src="usuario.jpg" alt="Usuario" class="h-full w-full object-contain transition-transform duration-300 group-hover:scale-110" />
+            </div>
+
+            <span class="w-full py-2.5 px-4 rounded-xl text-center font-bold text-green-600 bg-green-50 transition-colors duration-300 group-hover:bg-green-600 group-hover:text-white"> Soy Usuario </span>
+          </div>
+
+          <!-- TARJETA 2: NEGOCIO -->
+          <div class="group cursor-pointer flex flex-col justify-between items-center p-6 rounded-2xl border-2 border-gray-100 bg-white shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-green-600 hover:shadow-xl hover:shadow-green-600/15 hover:bg-green-50/30">
+            <div class="w-full text-center">
+              <h1 class="text-2xl lg:text-3xl font-extrabold text-green-600 tracking-wider">NEGOCIO</h1>
+              <p class="text-sm md:text-base text-gray-600 font-medium mt-2 min-h-[3rem] line-clamp-2">Haz crecer tu local y llega a más clientes.</p>
+            </div>
+
+            <div class="my-6 w-full h-48 flex items-center justify-center overflow-hidden">
+              <img src="negocio.jpg" alt="Negocio" class="h-full w-full object-contain transition-transform duration-300 group-hover:scale-110" />
+            </div>
+
+            <span class="w-full py-2.5 px-4 rounded-xl text-center font-bold text-green-600 bg-green-50 transition-colors duration-300 group-hover:bg-green-600 group-hover:text-white"> Tengo un Negocio </span>
+          </div>
+
+          <!-- TARJETA 3: PROFESIONAL -->
+          <div class="group cursor-pointer flex flex-col justify-between items-center p-6 rounded-2xl border-2 border-gray-100 bg-white shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-green-600 hover:shadow-xl hover:shadow-green-600/15 hover:bg-green-50/30">
+            <div class="w-full text-center">
+              <h1 class="text-2xl lg:text-3xl font-extrabold text-green-600 tracking-wide">PROFESIONAL</h1>
+              <p class="text-sm md:text-base text-gray-600 font-medium mt-2 min-h-[3rem] line-clamp-2">Ofrece tus servicios y conecta con la comunidad.</p>
+            </div>
+
+            <div class="my-6 w-full h-48 flex items-center justify-center overflow-hidden">
+              <img src="profesionales.jpg" alt="Profesional" class="h-full w-full object-contain transition-transform duration-300 group-hover:scale-110" />
+            </div>
+
+            <span class="w-full py-2.5 px-4 rounded-xl text-center font-bold text-green-600 bg-green-50 transition-colors duration-300 group-hover:bg-green-600 group-hover:text-white"> Soy Profesional </span>
+          </div>
+        </div>
+      </div>
+    </dialog>
+  }
+
+  <!-- FIN :: MODAL REGISTRAR USUARIO -->
 </div>
